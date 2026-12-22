@@ -45,7 +45,7 @@ main>.held{--h:clamp(560px,min(50vw,100svh - 116px),860px);--s:calc((var(--h) - 
 .wand{display:flex;gap:14px;margin-right:calc(var(--s)*-.12)}.wand>div{display:grid;gap:14px;align-content:start;flex:none}.wand img{border-radius:6px}
 .wand>div:nth-child(1){width:var(--s);padding-top:25px}.wand>div:nth-child(2){width:calc(var(--s)*.88);padding-top:calc(var(--h)*.105)}.wand>div:nth-child(3){width:calc(var(--s)*.78)}
 .wand>div:nth-child(3) img{border-top-left-radius:0;border-top-right-radius:0}.wand>div:nth-child(3) figure+figure img{border-radius:6px}
-@media(prefers-reduced-motion:no-preference){.wand figure{animation:auf .7s cubic-bezier(.2,.7,.2,1) both}.f3{animation-delay:.08s}.f5{animation-delay:.16s}.f2{animation-delay:.2s}.f4{animation-delay:.28s}.f6{animation-delay:.32s}.f7{animation-delay:.38s}@keyframes auf{from{opacity:0;transform:translateY(28px)}}}
+@media(prefers-reduced-motion:no-preference){.wand figure{animation:auf .7s cubic-bezier(.2,.7,.2,1) both}.f3{animation-delay:.08s}.f5{animation-delay:.16s}.f2{animation-delay:.2s}.f4{animation-delay:.28s}.f6{animation-delay:.32s}.f7{animation-delay:.38s}@keyframes auf{from{transform:translateY(34px)}}}
 main>.wege{padding:0;margin-top:-1px;background:linear-gradient(var(--nacht) 50%,var(--hell) 50%);position:relative}
 .wege ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .wege a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 18px;align-content:center;align-items:center;height:100%;background:#fff;border-radius:8px;padding:24px 26px;color:var(--tinte);text-decoration:none;box-shadow:var(--schatten);transition:translate .2s}
